@@ -1,0 +1,199 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\Desktop\\RegistrForm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|c:\\users\\student\\desktop\\registrform\\registrform\\pages\\basketpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|solutionrelative:registrform\\pages\\basketpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|c:\\users\\student\\desktop\\registrform\\registrform\\pages\\basketpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|solutionrelative:registrform\\pages\\basketpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|c:\\users\\student\\desktop\\registrform\\registrform\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|solutionrelative:registrform\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|c:\\users\\student\\desktop\\registrform\\registrform\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|solutionrelative:registrform\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|c:\\users\\student\\desktop\\registrform\\registrform\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|solutionrelative:registrform\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|c:\\users\\student\\desktop\\registrform\\registrform\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|solutionrelative:registrform\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|c:\\users\\student\\desktop\\registrform\\registrform\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|solutionrelative:registrform\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|c:\\users\\student\\desktop\\registrform\\registrform\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|solutionrelative:registrform\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|c:\\users\\student\\desktop\\registrform\\registrform\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|solutionrelative:registrform\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|c:\\users\\student\\desktop\\registrform\\registrform\\pages\\registrpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|solutionrelative:registrform\\pages\\registrpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|c:\\users\\student\\desktop\\registrform\\registrform\\pages\\registrpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D3D166C5-5125-4AF8-BBEA-3031B190A0D9}|RegistrForm\\RegistrForm.csproj|solutionrelative:registrform\\pages\\registrpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "RegistrForm\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Models\\Order.cs",
+              "RelativeToolTip": "RegistrForm\\Models\\Order.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T15:48:28.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BasketPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\BasketPage.xaml.cs",
+              "RelativeDocumentMoniker": "RegistrForm\\Pages\\BasketPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\BasketPage.xaml.cs",
+              "RelativeToolTip": "RegistrForm\\Pages\\BasketPage.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAADwvxsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T15:14:07.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BasketPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\BasketPage.xaml",
+              "RelativeDocumentMoniker": "RegistrForm\\Pages\\BasketPage.xaml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\BasketPage.xaml*",
+              "RelativeToolTip": "RegistrForm\\Pages\\BasketPage.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-29T15:14:05.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "RegistrForm\\Pages\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "RegistrForm\\Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwB0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T15:52:34.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "RegistrForm\\Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "RegistrForm\\Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-28T17:06:40.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "RegistrForm\\Pages\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\LoginPage.xaml.cs",
+              "RelativeToolTip": "RegistrForm\\Pages\\LoginPage.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAlwCsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-25T16:03:09.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegistrPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\RegistrPage.xaml.cs",
+              "RelativeDocumentMoniker": "RegistrForm\\Pages\\RegistrPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\RegistrPage.xaml.cs",
+              "RelativeToolTip": "RegistrForm\\Pages\\RegistrPage.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwCAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-23T15:52:19.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "RegistrForm\\Pages\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\LoginPage.xaml",
+              "RelativeToolTip": "RegistrForm\\Pages\\LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-23T16:12:03.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegistrPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\RegistrPage.xaml",
+              "RelativeDocumentMoniker": "RegistrForm\\Pages\\RegistrPage.xaml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\Pages\\RegistrPage.xaml",
+              "RelativeToolTip": "RegistrForm\\Pages\\RegistrPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-23T15:50:23.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "RegistrForm\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\MainWindow.xaml",
+              "RelativeToolTip": "RegistrForm\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-23T15:21:48.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RegistrForm\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\RegistrForm\\RegistrForm\\MainWindow.xaml.cs",
+              "RelativeToolTip": "RegistrForm\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-23T15:21:45.5Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

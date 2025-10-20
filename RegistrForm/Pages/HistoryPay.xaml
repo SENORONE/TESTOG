@@ -1,0 +1,54 @@
+﻿<Page x:Class="RegistrForm.Pages.HistoryPay"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:RegistrForm.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="HistoryPay">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="История заказов" FontSize="24" FontWeight="Bold" Margin="0,0,0,20" Foreground="AliceBlue"/>
+
+        <ListView x:Name="LvOrders" Grid.Row="1" BorderThickness="0">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border BorderBrush="#E0E0E0" BorderThickness="0,0,0,1" Padding="10">
+                        <StackPanel>
+                            <TextBlock Text="{Binding Product}" FontWeight="Bold" FontSize="16"/>
+                            <StackPanel Orientation="Horizontal" Margin="0,5,0,0">
+                                <TextBlock Text="Дата: " Foreground="Gray"/>
+                                <TextBlock Text="{Binding OrderDate, StringFormat=d}" Foreground="Gray"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="Цена: " Foreground="Gray"/>
+                                <TextBlock Text="{Binding Price, StringFormat={}{0:C}}" Foreground="Gray"/>
+                                <TextBlock Text=" × " Foreground="Gray"/>
+                                <TextBlock Text="{Binding Quantity}" Foreground="Gray"/>
+                                <TextBlock Text=" = " Foreground="Gray"/>
+                                <TextBlock Text="{Binding Total, StringFormat={}{0:C}}" FontWeight="Bold" Foreground="White"/>
+                            </StackPanel>
+                            <TextBlock Text="{Binding Status}" Foreground="#F9C22E" FontStyle="Italic" Margin="0,5,0,0"/>
+                        </StackPanel>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <Button Background="#F9C22E" VerticalAlignment="Top" x:Name="Bt_Back" Click="Bt_Back_Click" HorizontalAlignment="Right" Margin="0 10 10 0"
+          Width="100"
+          Height="30"
+          Content="Назад"
+         
+          IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+Style="{StaticResource MaterialDesignFlatSecondaryMidBgButton}"
+ToolTip="MaterialDesignFlatSecondaryMidBgButton"
+/>
+
+    </Grid>
+</Page>

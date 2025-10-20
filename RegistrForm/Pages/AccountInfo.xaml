@@ -1,0 +1,73 @@
+﻿<Page x:Class="RegistrForm.Pages.AccountInfo"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:RegistrForm.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AccountInfo">
+
+    <Grid>
+
+        <StackPanel>
+            <TextBlock Margin="10 10 0 0" FontSize="14" Foreground="AliceBlue">Имя</TextBlock>
+            <TextBlock x:Name="TbUserName" Margin="10 10 0 0" FontSize="20" Foreground="White"/>
+            <TextBlock Margin="10 10 0 0" FontSize="14" Foreground="AliceBlue">Почта</TextBlock>
+            <TextBlock x:Name="TbEmail" Margin="10 10 0 0" FontSize="20" Foreground="White"/>
+            <TextBlock Margin="10 10 0 0" FontSize="14" Foreground="AliceBlue">Номер телефона</TextBlock>
+            <TextBlock x:Name="TbPhone" Margin="10 10 0 0" FontSize="20" Foreground="White"/>
+            <TextBlock Margin="10 10 0 0" FontSize="14" Foreground="AliceBlue">Адрес</TextBlock>
+            <TextBlock x:Name="TbAdress" Margin="10 10 0 0" FontSize="20" Foreground="White"/>
+            <TextBlock Margin="10 10 0 0" FontSize="14" Foreground="AliceBlue">Дата регистрации</TextBlock>
+            <TextBlock x:Name="TbRegistrDate" Margin="10 10 0 0" FontSize="20" Foreground="White"/>
+            
+
+        </StackPanel>
+
+
+        <Button Background="#F9C22E" VerticalAlignment="Top" x:Name="Bt_Back" Click="Bt_Back_Click" HorizontalAlignment="Right" Margin="0 10 10 0"
+          Width="100"
+          Height="30"
+          Content="Назад"
+         
+          IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+Style="{StaticResource MaterialDesignFlatSecondaryMidBgButton}"
+ToolTip="MaterialDesignFlatSecondaryMidBgButton"
+/>
+
+        <Button Background="#F9C22E" VerticalAlignment="Top" x:Name="Bt_HistoryPay" Click="Bt_HistoryPay_Click" HorizontalAlignment="Right" Margin="0 50 10 0"
+          Width="150"
+          Height="30"
+          Content="История заказов"
+         
+          IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+Style="{StaticResource MaterialDesignFlatSecondaryMidBgButton}"
+ToolTip="MaterialDesignFlatSecondaryMidBgButton"
+/>
+
+        <Button Background="#F9C22E" VerticalAlignment="Bottom" x:Name="Bt_LogOut" Click="Bt_LogOut_Click" HorizontalAlignment="Right" Margin="0 0 10 10"
+            Width="100"
+            Height="30"
+            Content="Выйти"
+           
+            IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+  Style="{StaticResource MaterialDesignFlatSecondaryMidBgButton}"
+  ToolTip="MaterialDesignFlatSecondaryMidBgButton"
+  />
+        <Button Background="#990000" VerticalAlignment="Bottom" x:Name="Bt_DeleteAccount" Click="Bt_DeleteAccount_Click" HorizontalAlignment="Right" Margin="0 0 125 10"
+          Width="150"
+          Height="30"
+          Content="Удалить аккаунт" Foreground="#fce3e6"
+         
+          IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+Style="{StaticResource MaterialDesignFlatSecondaryMidBgButton}"
+ToolTip="MaterialDesignFlatSecondaryMidBgButton"
+/>
+
+
+
+
+
+    </Grid>
+</Page>

@@ -1,0 +1,116 @@
+﻿<Page x:Class="RegistrForm.Pages.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:RegistrForm.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="MainPage"
+      
+      >
+    
+    
+
+    <Grid Background="#313638">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="70"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Button Background="#F9C22E" VerticalAlignment="Center" x:Name="Bt_Account" Click="Bt_Account_Click" HorizontalAlignment="Right" Margin="0 0 10 0"
+          Width="100"
+          Height="30"
+          Content="Аккаунт"
+         
+          IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+Style="{StaticResource MaterialDesignFlatSecondaryMidBgButton}"
+ToolTip="MaterialDesignFlatSecondaryMidBgButton"
+/>
+        <!--<Button Background="#F9C22E" VerticalAlignment="Center" x:Name="Bt_LogOut" Click="Bt_LogOut_Click" HorizontalAlignment="Right" Margin="0 0 10 0"
+            Width="100"
+            Height="30"
+            Content="Выйти"
+           
+            IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+  Style="{StaticResource MaterialDesignFlatSecondaryMidBgButton}"
+  ToolTip="MaterialDesignFlatSecondaryMidBgButton"
+  />-->
+        
+        <Button Background="#F9C22E" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="10 0 0 0" x:Name="Bt_Catalog" 
+                Click="Bt_Catalog_Click"
+            Width="100"
+            Height="30"
+            Content="Каталог"
+                
+            
+            IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+  Style="{StaticResource MaterialDesignFlatSecondaryMidBgButton}"
+  ToolTip="MaterialDesignFlatSecondaryMidBgButton"
+        />
+        <Grid Grid.RowSpan="2" x:Name="PanelContainer" 
+            VerticalAlignment="Top" 
+            Height="450"  Width="300"
+            Margin="-1100,0,0,0"
+            Background="#313638"
+            RenderTransformOrigin="0.5,0.5"
+              Panel.ZIndex="100" Cursor="">
+
+            <Grid.RenderTransform>
+                <TranslateTransform x:Name="PanelTransform" X="0"/>
+            </Grid.RenderTransform>
+
+            <StackPanel Orientation="Vertical" Margin="10">
+                <TextBlock Text="Моя панель" FontSize="16" Margin="5" Foreground="#ffffe4"/>
+                <Button Content="Опция 1" Margin="5"/>
+                <Button Content="Опция 2" Margin="5"/>
+                <Button x:Name="BtClose" Content="Закрыть" Margin="5" Click="BtClose_Click" />
+            </StackPanel>
+        </Grid>
+        
+        <Button x:Name="basket" Click="basket_Click"  Background="#F9C22E" VerticalAlignment="Center"  Margin="450 0 0 0"
+          Width="100"
+          Height="30"
+          Content="Корзина"
+         
+          IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+Style="{StaticResource MaterialDesignFlatSecondaryMidBgButton}"
+ToolTip="MaterialDesignFlatSecondaryMidBgButton"
+/>
+
+        
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Grid.Row="1" Panel.ZIndex="99" >
+            <ItemsControl x:Name="ProductList">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel IsItemsHost="True"/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+
+                <ItemsControl.ItemTemplate >
+                    <DataTemplate>
+                        <Border BorderThickness="1" 
+            CornerRadius="8" Margin="8" Padding="10"
+            Width="200">
+                            <StackPanel >
+                                <!--<Image Source="{Binding Image}" Height="120" Stretch="UniformToFill" />-->
+                                <TextBlock Text="{Binding Name}" FontWeight="Bold" 
+                       Margin="0,5,0,0" TextWrapping="Wrap" FontSize="14" Foreground="#ffffe4"/>
+                                <TextBlock Text="{Binding Price, StringFormat={}{0:C}}" 
+                       Foreground="#04c77c" FontSize="14" FontWeight="Bold" Cursor=""/>
+                                <Button Content="В корзину" Margin="0,10,0,0" Background="#F9C22E" Click="AddToOrder_Click" />
+
+                            </StackPanel>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+
+
+
+
+
+        <Frame x:Name="Fr_main"  Grid.Row="1"></Frame>
+    </Grid>
+</Page>
